@@ -1,0 +1,11 @@
+C:\Users\rishi\My Folder\RTP_LiveProject\Ecommerce.Web\Ecommerce.Domain\bin\Debug\net8.0\Ecommerce.Domain.deps.json
+C:\Users\rishi\My Folder\RTP_LiveProject\Ecommerce.Web\Ecommerce.Domain\bin\Debug\net8.0\Ecommerce.Domain.dll
+C:\Users\rishi\My Folder\RTP_LiveProject\Ecommerce.Web\Ecommerce.Domain\bin\Debug\net8.0\Ecommerce.Domain.pdb
+C:\Users\rishi\My Folder\RTP_LiveProject\Ecommerce.Web\Ecommerce.Domain\obj\Debug\net8.0\Ecommerce.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rishi\My Folder\RTP_LiveProject\Ecommerce.Web\Ecommerce.Domain\obj\Debug\net8.0\Ecommerce.Domain.AssemblyInfoInputs.cache
+C:\Users\rishi\My Folder\RTP_LiveProject\Ecommerce.Web\Ecommerce.Domain\obj\Debug\net8.0\Ecommerce.Domain.AssemblyInfo.cs
+C:\Users\rishi\My Folder\RTP_LiveProject\Ecommerce.Web\Ecommerce.Domain\obj\Debug\net8.0\Ecommerce.Domain.csproj.CoreCompileInputs.cache
+C:\Users\rishi\My Folder\RTP_LiveProject\Ecommerce.Web\Ecommerce.Domain\obj\Debug\net8.0\Ecommerce.Domain.dll
+C:\Users\rishi\My Folder\RTP_LiveProject\Ecommerce.Web\Ecommerce.Domain\obj\Debug\net8.0\refint\Ecommerce.Domain.dll
+C:\Users\rishi\My Folder\RTP_LiveProject\Ecommerce.Web\Ecommerce.Domain\obj\Debug\net8.0\Ecommerce.Domain.pdb
+C:\Users\rishi\My Folder\RTP_LiveProject\Ecommerce.Web\Ecommerce.Domain\obj\Debug\net8.0\ref\Ecommerce.Domain.dll

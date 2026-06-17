@@ -1,0 +1,346 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0796F66A-512E-4A50-AAE3-8E7EE0AB5C82}|Ecommerce.Web\\Ecommerce.Web.csproj|c:\\users\\rishi\\my folder\\rtp_liveproject\\ecommerce.web\\ecommerce.web\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0796F66A-512E-4A50-AAE3-8E7EE0AB5C82}|Ecommerce.Web\\Ecommerce.Web.csproj|solutionrelative:ecommerce.web\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0796F66A-512E-4A50-AAE3-8E7EE0AB5C82}|Ecommerce.Web\\Ecommerce.Web.csproj|c:\\users\\rishi\\my folder\\rtp_liveproject\\ecommerce.web\\ecommerce.web\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0796F66A-512E-4A50-AAE3-8E7EE0AB5C82}|Ecommerce.Web\\Ecommerce.Web.csproj|solutionrelative:ecommerce.web\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0796F66A-512E-4A50-AAE3-8E7EE0AB5C82}|Ecommerce.Web\\Ecommerce.Web.csproj|c:\\users\\rishi\\my folder\\rtp_liveproject\\ecommerce.web\\ecommerce.web\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0796F66A-512E-4A50-AAE3-8E7EE0AB5C82}|Ecommerce.Web\\Ecommerce.Web.csproj|solutionrelative:ecommerce.web\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0796F66A-512E-4A50-AAE3-8E7EE0AB5C82}|Ecommerce.Web\\Ecommerce.Web.csproj|c:\\users\\rishi\\my folder\\rtp_liveproject\\ecommerce.web\\ecommerce.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0796F66A-512E-4A50-AAE3-8E7EE0AB5C82}|Ecommerce.Web\\Ecommerce.Web.csproj|solutionrelative:ecommerce.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0796F66A-512E-4A50-AAE3-8E7EE0AB5C82}|Ecommerce.Web\\Ecommerce.Web.csproj|c:\\users\\rishi\\my folder\\rtp_liveproject\\ecommerce.web\\ecommerce.web\\models\\productvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0796F66A-512E-4A50-AAE3-8E7EE0AB5C82}|Ecommerce.Web\\Ecommerce.Web.csproj|solutionrelative:ecommerce.web\\models\\productvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0796F66A-512E-4A50-AAE3-8E7EE0AB5C82}|Ecommerce.Web\\Ecommerce.Web.csproj|c:\\users\\rishi\\my folder\\rtp_liveproject\\ecommerce.web\\ecommerce.web\\models\\categoryvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0796F66A-512E-4A50-AAE3-8E7EE0AB5C82}|Ecommerce.Web\\Ecommerce.Web.csproj|solutionrelative:ecommerce.web\\models\\categoryvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45EDAF8D-E250-4B69-9AD4-997466044157}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|c:\\users\\rishi\\my folder\\rtp_liveproject\\ecommerce.web\\ecommerce.persistance\\configration\\productconfigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45EDAF8D-E250-4B69-9AD4-997466044157}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|solutionrelative:ecommerce.persistance\\configration\\productconfigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0796F66A-512E-4A50-AAE3-8E7EE0AB5C82}|Ecommerce.Web\\Ecommerce.Web.csproj|c:\\users\\rishi\\my folder\\rtp_liveproject\\ecommerce.web\\ecommerce.web\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0796F66A-512E-4A50-AAE3-8E7EE0AB5C82}|Ecommerce.Web\\Ecommerce.Web.csproj|solutionrelative:ecommerce.web\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45EDAF8D-E250-4B69-9AD4-997466044157}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|c:\\users\\rishi\\my folder\\rtp_liveproject\\ecommerce.web\\ecommerce.persistance\\configration\\categoryconfigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45EDAF8D-E250-4B69-9AD4-997466044157}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|solutionrelative:ecommerce.persistance\\configration\\categoryconfigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45EDAF8D-E250-4B69-9AD4-997466044157}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|c:\\users\\rishi\\my folder\\rtp_liveproject\\ecommerce.web\\ecommerce.persistance\\dependencyinjection\\persistnaceserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45EDAF8D-E250-4B69-9AD4-997466044157}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|solutionrelative:ecommerce.persistance\\dependencyinjection\\persistnaceserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45EDAF8D-E250-4B69-9AD4-997466044157}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|c:\\users\\rishi\\my folder\\rtp_liveproject\\ecommerce.web\\ecommerce.persistance\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45EDAF8D-E250-4B69-9AD4-997466044157}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|solutionrelative:ecommerce.persistance\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45EDAF8D-E250-4B69-9AD4-997466044157}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|c:\\users\\rishi\\my folder\\rtp_liveproject\\ecommerce.web\\ecommerce.persistance\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45EDAF8D-E250-4B69-9AD4-997466044157}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|solutionrelative:ecommerce.persistance\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45EDAF8D-E250-4B69-9AD4-997466044157}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|c:\\users\\rishi\\my folder\\rtp_liveproject\\ecommerce.web\\ecommerce.persistance\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45EDAF8D-E250-4B69-9AD4-997466044157}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|solutionrelative:ecommerce.persistance\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45EDAF8D-E250-4B69-9AD4-997466044157}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|c:\\users\\rishi\\my folder\\rtp_liveproject\\ecommerce.web\\ecommerce.persistance\\interfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45EDAF8D-E250-4B69-9AD4-997466044157}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|solutionrelative:ecommerce.persistance\\interfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7049C67-9369-4A6D-BE98-C974012B859B}|Ecommerce.Apllication\\Ecommerce.Apllication.csproj|c:\\users\\rishi\\my folder\\rtp_liveproject\\ecommerce.web\\ecommerce.apllication\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7049C67-9369-4A6D-BE98-C974012B859B}|Ecommerce.Apllication\\Ecommerce.Apllication.csproj|solutionrelative:ecommerce.apllication\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7049C67-9369-4A6D-BE98-C974012B859B}|Ecommerce.Apllication\\Ecommerce.Apllication.csproj|c:\\users\\rishi\\my folder\\rtp_liveproject\\ecommerce.web\\ecommerce.apllication\\servies\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7049C67-9369-4A6D-BE98-C974012B859B}|Ecommerce.Apllication\\Ecommerce.Apllication.csproj|solutionrelative:ecommerce.apllication\\servies\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{848BCA0F-F49B-4015-B53C-77603F71016A}|Ecommerce.Domain\\Ecommerce.Domain.csproj|c:\\users\\rishi\\my folder\\rtp_liveproject\\ecommerce.web\\ecommerce.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{848BCA0F-F49B-4015-B53C-77603F71016A}|Ecommerce.Domain\\Ecommerce.Domain.csproj|solutionrelative:ecommerce.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45EDAF8D-E250-4B69-9AD4-997466044157}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|c:\\users\\rishi\\my folder\\rtp_liveproject\\ecommerce.web\\ecommerce.persistance\\ecommerce.persistance.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{45EDAF8D-E250-4B69-9AD4-997466044157}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|solutionrelative:ecommerce.persistance\\ecommerce.persistance.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FD55085-4D1A-437B-84C3-0DD06A50CBEE}|Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj|c:\\users\\rishi\\my folder\\rtp_liveproject\\ecommerce.web\\ecommerce.infrastructure\\ecommerce.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8FD55085-4D1A-437B-84C3-0DD06A50CBEE}|Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj|solutionrelative:ecommerce.infrastructure\\ecommerce.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7049C67-9369-4A6D-BE98-C974012B859B}|Ecommerce.Apllication\\Ecommerce.Apllication.csproj|c:\\users\\rishi\\my folder\\rtp_liveproject\\ecommerce.web\\ecommerce.apllication\\ecommerce.apllication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F7049C67-9369-4A6D-BE98-C974012B859B}|Ecommerce.Apllication\\Ecommerce.Apllication.csproj|solutionrelative:ecommerce.apllication\\ecommerce.apllication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{34c7837f-3b3a-449c-bdf0-bdad86cbaf4a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Web\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "Ecommerce.Web\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Web\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "Ecommerce.Web\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-16T18:42:33.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Web\\Program.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Web\\Program.cs",
+              "RelativeToolTip": "Ecommerce.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T18:36:13.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Web\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Ecommerce.Web\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Web\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Ecommerce.Web\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-15T18:55:44.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Categoryvm.cs",
+              "DocumentMoniker": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Web\\Models\\Categoryvm.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Web\\Models\\Categoryvm.cs",
+              "ToolTip": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Web\\Models\\Categoryvm.cs",
+              "RelativeToolTip": "Ecommerce.Web\\Models\\Categoryvm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T17:26:43.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Productvm.cs",
+              "DocumentMoniker": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Web\\Models\\Productvm.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Web\\Models\\Productvm.cs",
+              "ToolTip": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Web\\Models\\Productvm.cs",
+              "RelativeToolTip": "Ecommerce.Web\\Models\\Productvm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T17:26:20.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Web\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Web\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Web\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Ecommerce.Web\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T17:25:24.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Web\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Web\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Web\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Ecommerce.Web\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAMwCAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T17:24:57.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductConfigration.cs",
+              "DocumentMoniker": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Persistance\\Configration\\ProductConfigration.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Persistance\\Configration\\ProductConfigration.cs",
+              "ToolTip": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Persistance\\Configration\\ProductConfigration.cs",
+              "RelativeToolTip": "Ecommerce.Persistance\\Configration\\ProductConfigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T16:10:34.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PersistnaceServiceRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Persistance\\DependencyInjection\\PersistnaceServiceRegistration.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Persistance\\DependencyInjection\\PersistnaceServiceRegistration.cs",
+              "ToolTip": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Persistance\\DependencyInjection\\PersistnaceServiceRegistration.cs",
+              "RelativeToolTip": "Ecommerce.Persistance\\DependencyInjection\\PersistnaceServiceRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T16:09:08.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CategoryConfigration.cs",
+              "DocumentMoniker": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Persistance\\Configration\\CategoryConfigration.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Persistance\\Configration\\CategoryConfigration.cs",
+              "ToolTip": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Persistance\\Configration\\CategoryConfigration.cs",
+              "RelativeToolTip": "Ecommerce.Persistance\\Configration\\CategoryConfigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T18:33:42.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Persistance\\Repositories\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Persistance\\Repositories\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Persistance\\Repositories\\CategoryRepository.cs",
+              "RelativeToolTip": "Ecommerce.Persistance\\Repositories\\CategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T18:32:20.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Persistance\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Persistance\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Persistance\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "Ecommerce.Persistance\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAewCYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T18:31:56.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Persistance\\Interfaces\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Persistance\\Interfaces\\ICategoryRepository.cs",
+              "ToolTip": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Persistance\\Interfaces\\ICategoryRepository.cs",
+              "RelativeToolTip": "Ecommerce.Persistance\\Interfaces\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T18:30:57.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Persistance\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Persistance\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Persistance\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "Ecommerce.Persistance\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T18:30:45.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Ecommerce.Persistance.csproj",
+              "DocumentMoniker": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Persistance\\Ecommerce.Persistance.csproj",
+              "RelativeDocumentMoniker": "Ecommerce.Persistance\\Ecommerce.Persistance.csproj",
+              "ToolTip": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Persistance\\Ecommerce.Persistance.csproj",
+              "RelativeToolTip": "Ecommerce.Persistance\\Ecommerce.Persistance.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-11T18:28:28.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Ecommerce.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj",
+              "RelativeToolTip": "Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-11T18:14:03.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Apllication\\Servies\\ProductService.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Apllication\\Servies\\ProductService.cs",
+              "ToolTip": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Apllication\\Servies\\ProductService.cs",
+              "RelativeToolTip": "Ecommerce.Apllication\\Servies\\ProductService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T18:06:12.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Apllication\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Apllication\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Apllication\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "Ecommerce.Apllication\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T18:05:00.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Ecommerce.Apllication.csproj",
+              "DocumentMoniker": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Apllication\\Ecommerce.Apllication.csproj",
+              "RelativeDocumentMoniker": "Ecommerce.Apllication\\Ecommerce.Apllication.csproj",
+              "ToolTip": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Apllication\\Ecommerce.Apllication.csproj",
+              "RelativeToolTip": "Ecommerce.Apllication\\Ecommerce.Apllication.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-11T17:57:03.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Domain\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Domain\\Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\rishi\\My Folder\\RTP_LiveProject\\Ecommerce.Web\\Ecommerce.Domain\\Entities\\Category.cs",
+              "RelativeToolTip": "Ecommerce.Domain\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T17:48:13.199Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
